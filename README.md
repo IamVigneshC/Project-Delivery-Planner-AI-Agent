@@ -46,7 +46,6 @@ The agent acts as a senior PMO Project Scheduler. It creates project schedules u
 - **Design Authority planning:** Incorporates DA applicability and relevant P2D, P2B, and P2O governance stages and approval activities.
 - **Excel project plan generation:** Produces a professionally formatted workbook with a project plan and Gantt chart.
 - **Schedule validation:** Checks the generated schedule before delivery.
-- **Template-aware output:** Retains the existing structure and task sequence when a user supplies a workbook template.
 
 ## Reusable Skills
 
